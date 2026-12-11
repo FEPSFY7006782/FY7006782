@@ -409,4 +409,26 @@
 
         window.onload = getLastUpdatedTime;
     </script>
+
+     <p id="totalWordCount"></p>
+
+    <hr>
+
+    <script>
+      function displayWordCount(sectionId, outputId) {
+
+        const text = document.getElementById(sectionId).textContent;
+
+    
+        const wordArray = text.trim().split(/\s+/);
+
+     
+        const wordCount = wordArray.length;
+
+  
+        return wordCount;
+      }
+
+       function displayTotalWordCount() {
+
       
