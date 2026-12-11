@@ -96,3 +96,11 @@
     <h3 id="Introduction">Introduction</h3>
     <p id="Introduction_InText">Football is often a low goal-scoring game and frequently matches are decided by chance – such as a ball being deflected or a mistake made by a goalkeeper. Probability therefore gives a more reliable picture of performance than the scoreline alone (<a href="https://doi.org/10.1371/journal.pone.0282295">Mead, O’Hare and McMenemy, 2023</a>). Clubs, media and betting companies use probability to analyse and forecast football match outcomes. Here we explore two such probability methods – expected goals (xG) and the Poisson distribution (<a href="https://doi.org/10.1111/j.1467-9574.1982.tb00782.x">Maher, 1982</a>). Again, both are used to analyse the 2025/26 season of the Premier League. Whilst providing valuable information on probable football match results – this article shows that probability models are also restricted by factors including chance events, limited data sets and approximations.</p>
 
+     <hr>
+    <h3 id="Method">Method</h3>
+    <p id="Method_InText1">Expected goals assigns a probability of scoring to each shot. A team’s expected goals is simply the total of these individual probabilities. Because shots are far more common than goals, xG is less affected by luck, and it predicts future success better than traditional statistics (<a href="https://doi.org/10.1371/journal.pone.0282295">Mead, O’Hare and McMenemy, 2023</a>).</p>
+    <p id="Method_InText2">The Poisson distribution is used to model the number of goals scored. For a team which scores goals at an average rate of λ per game, the probability of scoring k goals is given by:</p>
+    <p>P(k) = λ^k e^(−λ)/k!</p>
+    <p id="Method_InText3">Modelling both teams this way gives win, draw and loss probabilities (<a href="https://doi.org/10.1371/journal.pone.0268511">Penn and Donnelly, 2022</a>). For a Poisson distribution, the variance is equal to the mean – providing a straightforward means to assess whether the model has been correctly applied. Together, the approaches provide different but related information – xG evaluates the quality of scoring opportunities whereas Poisson uses an estimated average goal scoring rate to calculate probabilities of score-lines being achieved. Both sets of predictions are then compared with actual results.</p>
+
+
