@@ -362,6 +362,7 @@
     <video src="freecompress-ENG0018 Presentation.mp4" width="800" height="400" controls>
     </video>
 
+    <div id="last-updated">Loading last update time...</div>
     <button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
       Verify Last Modified Time
     </button>
@@ -389,7 +390,7 @@
           if (commits && commits.length > 0) {
             const lastCommitDate = new Date(commits[0].commit.committer.date);
 
-    <div id="last-updated">Loading last update time...</div>
+    
 
            document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
           } else {
