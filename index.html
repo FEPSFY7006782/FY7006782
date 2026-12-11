@@ -390,3 +390,13 @@
             const lastCommitDate = new Date(commits[0].commit.committer.date);
 
     <div id="last-updated">Loading last update time...</div>
+
+           document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
+          } else {
+            document.getElementById('last-updated').innerText = 'No commits found in the repository.';
+          }
+        } catch (error) {
+          console.error('Error fetching the last updated time:', error);
+          document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
+        }
+      }
