@@ -94,19 +94,19 @@
 
     <hr>
     <h3 id="Introduction">Introduction</h3>
-    <p id="Introduction_InText">Football is often a low goal-scoring game and frequently matches are decided by chance – such as a ball being deflected or a mistake made by a goalkeeper. Probability therefore gives a more reliable picture of performance than the scoreline alone (<a href="https://doi.org/10.1371/journal.pone.0282295">Mead, O’Hare and McMenemy, 2023</a>). Clubs, media and betting companies use probability to analyse and forecast football match outcomes. Here we explore two such probability methods – expected goals (xG) and the Poisson distribution (<a href="https://doi.org/10.1111/j.1467-9574.1982.tb00782.x">Maher, 1982</a>). Again, both are used to analyse the 2025/26 season of the Premier League. Whilst providing valuable information on probable football match results – this article shows that probability models are also restricted by factors including chance events, limited data sets and approximations.</p>
+    <p id="Introduction_InText">Football is often a low goal-scoring game and frequently matches are decided by chance - such as a ball being deflected or a mistake made by a goalkeeper. Probability therefore gives a more reliable picture of performance than the scoreline alone (<a href="https://doi.org/10.1371/journal.pone.0282295">Mead, O’Hare and McMenemy, 2023</a>). Clubs, media and betting companies use probability to analyse and forecast football match outcomes. Here we explore two such probability methods – expected goals (xG) and the Poisson distribution (<a href="https://doi.org/10.1111/j.1467-9574.1982.tb00782.x">Maher, 1982</a>). Again, both are used to analyse the 2025/26 season of the Premier League. Whilst providing valuable information on probable football match results - this article shows that probability models are also restricted by factors including chance events, limited data sets and approximations.</p>
 
      <hr>
     <h3 id="Method">Method</h3>
     <p id="Method_InText1">Expected goals assigns a probability of scoring to each shot. A team’s expected goals is simply the total of these individual probabilities. Because shots are far more common than goals, xG is less affected by luck, and it predicts future success better than traditional statistics (<a href="https://doi.org/10.1371/journal.pone.0282295">Mead, O’Hare and McMenemy, 2023</a>).</p>
     <p id="Method_InText2">The Poisson distribution is used to model the number of goals scored. For a team which scores goals at an average rate of λ per game, the probability of scoring k goals is given by:</p>
     <p>P(k) = λ^k e^(−λ)/k!</p>
-    <p id="Method_InText3">Modelling both teams this way gives win, draw and loss probabilities (<a href="https://doi.org/10.1371/journal.pone.0268511">Penn and Donnelly, 2022</a>). For a Poisson distribution, the variance is equal to the mean – providing a straightforward means to assess whether the model has been correctly applied. Together, the approaches provide different but related information – xG evaluates the quality of scoring opportunities whereas Poisson uses an estimated average goal scoring rate to calculate probabilities of score-lines being achieved. Both sets of predictions are then compared with actual results.</p>
+    <p id="Method_InText3">Modelling both teams this way gives win, draw and loss probabilities (<a href="https://doi.org/10.1371/journal.pone.0268511">Penn and Donnelly, 2022</a>). For a Poisson distribution, the variance is equal to the mean - providing a straightforward means to assess whether the model has been correctly applied. Together, the approaches provide different but related information - xG evaluates the quality of scoring opportunities whereas Poisson uses an estimated average goal scoring rate to calculate probabilities of score-lines being achieved. Both sets of predictions are then compared with actual results.</p>
     <hr>
     <h3 id="Results">Results</h3>
 
     <h4>Expected goal</h4>
-    <p id="Results_InText1">Table 1 shows how each team’s xG compares to their actual number of goals scored. As expected, there is a high level of association (r=0.84) between these variables – reflecting xG’s ability to assess the quality of scoring opportunities. However, on average teams still differ by around 5.2 goals.</p>
+    <p id="Results_InText1">Table 1 shows how each team’s xG compares to their actual number of goals scored. As expected, there is a high level of association (r=0.84) between these variables - reflecting xG’s ability to assess the quality of scoring opportunities. However, on average teams still differ by around 5.2 goals.</p>
 <b>Table 1: Expected goals and actual goals, Premier League 2025/26</b>
     <table>
       <tr>
@@ -237,7 +237,7 @@
       </tr>
     </table>
 
-     <p id="Results_InText2">Tottenham over-performed their xG by 7.9 goals (around 20%) – the biggest surplus seen in the league. Conversely Crystal Palace under performed by 17.2 goals. Across a season such discrepancies may be due to factors including team performance, quality of goalkeeper and/or good (or bad) fortune.</p>
+     <p id="Results_InText2">Tottenham over-performed their xG by 7.9 goals (around 20%) - the biggest surplus seen in the league. Conversely Crystal Palace under performed by 17.2 goals. Across a season such discrepancies may be due to factors including team performance, quality of goalkeeper and/or good (or bad) fortune.</p>
 
  <div id="chart_div"></div>
 
@@ -325,15 +325,15 @@
       </tr>
     </table>
 
-     <p id="Results_InText4">The model describes the general pattern of goals – predominantly 1 and 2. However, Tottenham did not score as infrequently as expected (only in 7 matches) and never scored 4+ goals. Further, Tottenham showed lower dispersion around their goal totals (variance = 0.72) than predicted by the model (variance = 1.26). Using xG leads to a value of λ≈1.06. This predicts that Tottenham would go 13.2 matches without scoring – almost double the actual figure (7). Again, this reflects the ‘over-performance’ identified in Table 1 – but analysed using the Poisson approach.</p>
+     <p id="Results_InText4">The model describes the general pattern of goals - predominantly 1 and 2. However, Tottenham did not score as infrequently as expected (only in 7 matches) and never scored 4+ goals. Further, Tottenham showed lower dispersion around their goal totals (variance = 0.72) than predicted by the model (variance = 1.26). Using xG leads to a value of λ≈1.06. This predicts that Tottenham would go 13.2 matches without scoring - almost double the actual figure (7). Again, this reflects the ‘over-performance’ identified in Table 1 - but analysed using the Poisson approach.</p>
 
      <hr>
     <h3 id="Discussion">Discussion</h3>
-    <p id="Discussion_InText">Both models provide useful approximations of goal scoring behaviour. However, neither perfectly describes goal scoring. Goals do not occur independently – for example, a goal can change how a match is played, for example when a leading team sits back (<a href="https://doi.org/10.1371/journal.pone.0268511">Penn and Donnelly, 2022</a>). And whilst results agree well with the models (given only 38 matches were analysed), they do not confirm that these models are correct. Whilst xG provided a good indication of league wide goal scoring behaviour, there were significant differences between actual and predicted goals. Again, Tottenham’s performance could be due to both good fortune and good practice. Both goal and xG based models predicted around 11 and 13 matches respectively where no goals would be scored – compared to just 7 matches. Care should therefore be taken when using models to predict future goal scoring behaviour for clubs – models should support (not supplant) decision making. There are also some restrictions on this analysis – it only considers performance for one team (and does not take into consideration the standard of teams they play against, nor whether games were at home or away). Furthermore, λ was derived using the same set of 38 games which were subsequently analysed to assess model performance. Models assessed in this way will generally look more accurate than they are – a better approach would be to calculate λ for one season and then compare this with another season. xG depends upon a model used by a data supplier. Future work could test λ on a later season or use a double Poisson model with attacking and defensive strengths (<a href="https://doi.org/10.1371/journal.pone.0268511">Penn and Donnelly, 2022</a>).</p>
+    <p id="Discussion_InText">Both models provide useful approximations of goal scoring behaviour. However, neither perfectly describes goal scoring. Goals do not occur independently - for example, a goal can change how a match is played, for example when a leading team sits back (<a href="https://doi.org/10.1371/journal.pone.0268511">Penn and Donnelly, 2022</a>). And whilst results agree well with the models (given only 38 matches were analysed), they do not confirm that these models are correct. Whilst xG provided a good indication of league wide goal scoring behaviour, there were significant differences between actual and predicted goals. Again, Tottenham’s performance could be due to both good fortune and good practice. Both goal and xG based models predicted around 11 and 13 matches respectively where no goals would be scored - compared to just 7 matches. Care should therefore be taken when using models to predict future goal scoring behaviour for clubs - models should support (not supplant) decision making. There are also some restrictions on this analysis – it only considers performance for one team (and does not take into consideration the standard of teams they play against, nor whether games were at home or away). Furthermore, λ was derived using the same set of 38 games which were subsequently analysed to assess model performance. Models assessed in this way will generally look more accurate than they are - a better approach would be to calculate λ for one season and then compare this with another season. xG depends upon a model used by a data supplier. Future work could test λ on a later season or use a double Poisson model with attacking and defensive strengths (<a href="https://doi.org/10.1371/journal.pone.0268511">Penn and Donnelly, 2022</a>).</p>
 
      <hr>
     <h3 id="Conclusion">Conclusion</h3>
-    <p id="Conclusion_InText">Alongside analysing actual events, probability can also be used to analyse the likelihood of events occurring. Both xG and the Poisson distribution accurately reflect (in a broad sense) how Tottenham scored goals. As with both methods, however, simplified assumptions have been made and data sets are limited – meaning these should be used as tools to assess the probability of various scenarios, rather than to definitively forecast future events.</p>
+    <p id="Conclusion_InText">Alongside analysing actual events, probability can also be used to analyse the likelihood of events occurring. Both xG and the Poisson distribution accurately reflect (in a broad sense) how Tottenham scored goals. As with both methods, however, simplified assumptions have been made and data sets are limited - meaning these should be used as tools to assess the probability of various scenarios, rather than to definitively forecast future events.</p>
 
      <hr>
     <h3 id="References">References</h3>
@@ -359,7 +359,7 @@
     <hr>
 
      <h3>Conference Presentation: How is probability used to model and predict outcomes in football?</h3>
-    <video src="ENG0018 Presentation.mp4" width="800" height="450" controls>
+    <video src="freecompress-ENG0018 Presentation.mp4" width="800" height="450" controls>
     </video>
 
     <button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
